@@ -44,21 +44,21 @@ npm run preview
 
 | Metric | Current value |
 |---|---:|
-| Active contribution days | **25** |
-| Current consecutive-day streak | **25 days** |
-| Longest streak | **25 days** |
-| Total successful heartbeats | **50** |
-| Last successful heartbeat | 2 Dec 2026, 16:04 EAT |
+| Active contribution days | **26** |
+| Current consecutive-day streak | **26 days** |
+| Longest streak | **26 days** |
+| Total successful heartbeats | **51** |
+| Last successful heartbeat | 3 Dec 2026, 05:00 EAT |
 
-### Today's Nairobi milestones — 2026-12-02
+### Today's Nairobi milestones — 2026-12-03
 
 | Moment | Scheduled time | Status |
 |---|---:|---|
 | 🌅 Morning | 06:00 EAT | ✅ Completed |
-| ☀️ Afternoon | 12:00 EAT | ✅ Completed |
+| ☀️ Afternoon | 12:00 EAT | ◻️ Pending |
 | 🌙 Evening | 18:00 EAT | ◻️ Pending |
 
-**Today:** 2/3 milestones completed · **Timezone:** Africa/Nairobi (EAT, UTC+3)
+**Today:** 1/3 milestones completed · **Timezone:** Africa/Nairobi (EAT, UTC+3)
 
 <!-- DAYCOUNT:END -->
 
