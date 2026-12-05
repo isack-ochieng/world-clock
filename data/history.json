@@ -361,6 +361,10 @@
         "evening": {
           "completedAt": "2026-12-05T01:27:04+03:00",
           "label": "Good evening"
+        },
+        "afternoon": {
+          "completedAt": "2026-12-05T14:45:42+03:00",
+          "label": "Good afternoon"
         }
       }
     }
