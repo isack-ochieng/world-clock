@@ -458,6 +458,15 @@
           "label": "Good evening"
         }
       }
+    },
+    {
+      "date": "2026-12-13",
+      "milestones": {
+        "morning": {
+          "completedAt": "2026-12-13T04:05:39+03:00",
+          "label": "Good morning"
+        }
+      }
     }
   ]
 }
