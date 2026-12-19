@@ -1,15 +1,15 @@
 {
   "timezone": "Africa/Nairobi",
-  "totalMilestones": 84,
+  "totalMilestones": 85,
   "totalDays": 42,
   "currentStreak": 42,
   "longestStreak": 42,
   "lastSuccessfulDate": "2026-12-19",
-  "lastSuccessfulAt": "2026-12-19T12:02:50+03:00",
-  "lastMilestone": "afternoon",
+  "lastSuccessfulAt": "2026-12-19T17:56:48+03:00",
+  "lastMilestone": "evening",
   "milestoneCounts": {
     "morning": 14,
     "afternoon": 31,
-    "evening": 39
+    "evening": 40
   }
 }
