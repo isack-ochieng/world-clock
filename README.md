@@ -1,5 +1,10 @@
 # World Clock
 
+Had a client, in the us , time difference for virtual meetings was impossible to keep track of. I know there are other simpler alternatives but why do things the easyway when you can do them the hard way 😅
+
+Also, this is for my streak
+
+
 A personal world clock and GitHub activity companion, built around **Africa/Nairobi (EAT, UTC+03:00)**.
 
 > The clock is live in the browser. The daily heartbeat is recorded by GitHub Actions at 06:00, 12:00 and 18:00 Nairobi time.
