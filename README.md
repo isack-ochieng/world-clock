@@ -84,4 +84,4 @@ The dashboard clock is independent of the scheduled GitHub workflow. GitHub Acti
 
 ---
 
-Made with care in Nairobi, Kenya. 🇰🇪
+Made Kenya. 🇰🇪
