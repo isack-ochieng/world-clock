@@ -718,6 +718,15 @@
           "label": "Good afternoon"
         }
       }
+    },
+    {
+      "date": "2027-01-02",
+      "milestones": {
+        "evening": {
+          "completedAt": "2027-01-02T00:40:10+03:00",
+          "label": "Good evening"
+        }
+      }
     }
   ]
 }
